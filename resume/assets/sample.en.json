@@ -1,0 +1,45 @@
+{
+  "lang": "en",
+  "theme": { "accent": "#1F5C73" },
+  "name": "Jordan Avery",
+  "title": "Senior Backend Engineer",
+  "contact": {
+    "location": "Remote (EU)",
+    "phone": "+1 555 ***-0100",
+    "email": "jordan.avery@example.com",
+    "links": ["github.com/example", "linkedin.com/in/example"]
+  },
+  "summary": "Backend engineer with 8 years building and scaling distributed services. Comfortable owning a system end to end — from API design and data modeling to deployment, observability, and on-call. Most recently focused on platform reliability and developer experience.",
+  "skills": [
+    { "label": "Languages", "items": "Go, Python, TypeScript, SQL" },
+    { "label": "Infrastructure", "items": "Kubernetes, Docker, Terraform, AWS (ECS, RDS, S3)" },
+    { "label": "Data", "items": "PostgreSQL, Redis, Kafka, event-driven design" },
+    { "label": "Practices", "items": "CI/CD, observability, load testing, incident response" }
+  ],
+  "experience": [
+    {
+      "org": "Northwind Labs", "tag": " (Series B)", "role": "Senior Backend Engineer", "date": "03/2021 – Present",
+      "bullets": [
+        "**Platform reliability**: led a reliability initiative that cut p99 API latency by [[42%]] and reduced error budget burn, improving uptime to [[99.95%]].",
+        "**Service decomposition**: extracted three high-traffic services from a monolith with zero-downtime migrations, enabling independent deploys for [[6 teams]].",
+        "Mentored four engineers and established the on-call runbook and incident review process."
+      ]
+    },
+    {
+      "org": "Globex Corporation", "role": "Backend Engineer", "date": "06/2017 – 02/2021",
+      "bullets": [
+        "Built the billing and metering pipeline handling [[~12M events/day]] on Kafka with exactly-once processing.",
+        "Designed the public REST API and SDKs; cut average integration time for partners from weeks to days."
+      ]
+    },
+    {
+      "org": "Initech", "role": "Software Engineer", "date": "07/2015 – 05/2017",
+      "bullets": [
+        "Shipped internal tooling and CRUD services; first exposure to production operations and code review at scale."
+      ]
+    }
+  ],
+  "education": [
+    { "org": "State University", "detail": "B.S. Computer Science", "date": "09/2011 – 06/2015" }
+  ]
+}

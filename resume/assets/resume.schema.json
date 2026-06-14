@@ -1,0 +1,83 @@
+{
+  "$schema": "http://json-schema.org/draft-07/schema#",
+  "$id": "https://example.com/resume.schema.json",
+  "title": "Resume",
+  "description": "Structured resume data consumed by build_pdf.py and build_docx.js. Text fields support **bold** and [[highlight]] inline markup.",
+  "type": "object",
+  "required": ["name"],
+  "additionalProperties": false,
+  "properties": {
+    "$schema": { "type": "string" },
+    "lang": {
+      "type": "string", "enum": ["zh", "en"], "default": "en",
+      "description": "Controls font and section labels. 'zh' enables CJK rendering."
+    },
+    "theme": {
+      "type": "object", "additionalProperties": false,
+      "properties": {
+        "accent": { "type": "string", "pattern": "^#?[0-9A-Fa-f]{6}$" },
+        "ink": { "type": "string", "pattern": "^#?[0-9A-Fa-f]{6}$" },
+        "muted": { "type": "string", "pattern": "^#?[0-9A-Fa-f]{6}$" },
+        "line": { "type": "string", "pattern": "^#?[0-9A-Fa-f]{6}$" }
+      }
+    },
+    "name": { "type": "string" },
+    "title": { "type": "string", "description": "Target role / headline." },
+    "contact": {
+      "type": "object", "additionalProperties": false,
+      "properties": {
+        "location": { "type": "string" },
+        "phone": { "type": "string", "description": "Mask digits for privacy, e.g. 138****0000." },
+        "email": { "type": "string" },
+        "links": { "type": "array", "items": { "type": "string" } }
+      }
+    },
+    "summary": { "type": "string" },
+    "skills": {
+      "type": "array",
+      "items": {
+        "type": "object", "required": ["label", "items"], "additionalProperties": false,
+        "properties": {
+          "label": { "type": "string" },
+          "items": { "type": "string", "description": "Competencies, typically comma-separated." }
+        }
+      }
+    },
+    "experience": {
+      "type": "array",
+      "items": {
+        "type": "object", "required": ["org"], "additionalProperties": false,
+        "properties": {
+          "org": { "type": "string" },
+          "tag": { "type": "string", "description": "Short suffix after the company, e.g. company type." },
+          "role": { "type": "string" },
+          "date": { "type": "string" },
+          "note": { "type": "string", "description": "One-line product/context subtitle." },
+          "bullets": { "type": "array", "items": { "type": "string" } },
+          "groups": {
+            "type": "array",
+            "description": "Use instead of bullets when one company spans multiple roles/phases.",
+            "items": {
+              "type": "object", "required": ["label"], "additionalProperties": false,
+              "properties": {
+                "label": { "type": "string" },
+                "bullets": { "type": "array", "items": { "type": "string" } }
+              }
+            }
+          }
+        }
+      }
+    },
+    "education": {
+      "type": "array",
+      "items": {
+        "type": "object", "required": ["org"], "additionalProperties": false,
+        "properties": {
+          "org": { "type": "string" },
+          "detail": { "type": "string", "description": "Major / degree." },
+          "date": { "type": "string" }
+        }
+      }
+    }
+  }
+}

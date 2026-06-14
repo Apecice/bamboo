@@ -1,0 +1,15 @@
+# Node deps (run `npm install` inside resume/ to fetch docx)
+node_modules/
+package-lock.json
+
+# Generated outputs — never commit a real person's resume
+*.pdf
+*.docx
+*.png
+
+# A filled-in resume.json is personal data; keep samples/template, drop the rest
+**/resume.json
+
+# Python
+__pycache__/
+*.pyc

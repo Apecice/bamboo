@@ -1,0 +1,28 @@
+{
+  "$schema": "./resume.schema.json",
+  "lang": "en",
+  "theme": { "accent": "#1F5C73" },
+  "name": "",
+  "title": "",
+  "contact": { "location": "", "phone": "", "email": "", "links": [] },
+  "summary": "",
+  "skills": [
+    { "label": "", "items": "" }
+  ],
+  "experience": [
+    {
+      "org": "", "tag": "", "role": "", "date": "",
+      "note": "",
+      "bullets": [ "" ]
+    },
+    {
+      "org": "", "role": "", "date": "",
+      "groups": [
+        { "label": "", "bullets": [ "" ] }
+      ]
+    }
+  ],
+  "education": [
+    { "org": "", "detail": "", "date": "" }
+  ]
+}

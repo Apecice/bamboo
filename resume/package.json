@@ -1,0 +1,13 @@
+{
+  "name": "resume-skill",
+  "version": "1.0.0",
+  "description": "Generate polished PDF + editable DOCX resumes from one resume.json (a Claude skill).",
+  "license": "MIT",
+  "private": true,
+  "scripts": {
+    "docx": "node scripts/build_docx.js"
+  },
+  "dependencies": {
+    "docx": "^9.0.0"
+  }
+}
